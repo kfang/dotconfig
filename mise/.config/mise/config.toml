@@ -8,16 +8,20 @@ GIT_EDITOR = 'nvim'
 aws-cli = { version = 'latest', os = ['macos'] }
 claude = 'latest'
 colima = { version = 'latest', os = ['macos'] }
+ffmpeg = "latest"
 github-cli = 'latest'
 herdr = 'latest'
 jq = 'latest'
 neovim = "0.12.5"
 opencode = { version = "latest", os = ['linux'] }
 ripgrep = 'latest'
+sqlite = "latest"
 starship = 'latest'
 terraform = { version = '1.14.1', os = ['macos'] }
+tmux = "latest"
 tree-sitter = { version = 'latest' }
 uv = { version = 'latest', os = ['macos'] }
+yt-dlp = { version = "latest", rename_exe = "yt-dlp" }
 
 [settings]
 idiomatic_version_file_enable_tools = ['java', 'node', 'python', 'terraform']
