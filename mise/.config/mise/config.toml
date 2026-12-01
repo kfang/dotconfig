@@ -4,23 +4,33 @@ VISUAL = 'nvim'
 GIT_EDITOR = 'nvim'
 
 [tools]
-# system tools
+# work stuff
 aws-cli = { version = 'latest', os = ['macos'] }
-claude = 'latest'
+claude = { version = 'latest', os = ['macos'] }
 colima = { version = 'latest', os = ['macos'] }
+terraform = { version = '1.14.1', os = ['macos'] }
+uv = { version = 'latest', os = ['macos'] }
+
+# languages
+go = { version = "latest" }
+lua = { version = "latest" }
+node = { version = "latest" }
+python = { version = "latest" }
+rust = { version = "latest" }
+
+# system tools
+codex = "latest"
 ffmpeg = "latest"
 github-cli = 'latest'
 herdr = 'latest'
 jq = 'latest'
 neovim = "0.12.5"
-opencode = { version = "latest", os = ['linux'] }
+pi = "latest"
 ripgrep = 'latest'
 sqlite = "latest"
 starship = 'latest'
-terraform = { version = '1.14.1', os = ['macos'] }
 tmux = "latest"
 tree-sitter = { version = 'latest' }
-uv = { version = 'latest', os = ['macos'] }
 yt-dlp = { version = "latest", rename_exe = "yt-dlp" }
 
 [settings]
